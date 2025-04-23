@@ -1,4 +1,6 @@
-# 🎨 邱君婷 Chiu Chun-Ting — 藝術家個人網站介紹 | Artist Website Overview
+# 🎨 邱君婷 Chiu Chun-Ting
+
+> 藝術家個人網站介紹 | Artist Website Overview
 
 歡迎來到邱君婷的藝術網站專案 Wiki。本頁將介紹藝術家創作理念、網站內容與相關連結，並指引你進一步探索她的視覺宇宙。
 
@@ -32,17 +34,15 @@ Welcome to the Wiki of Chiu Chun-Ting’s artist website. This page provides an 
 
 | 頁面 / Page | 說明 / Description |
 |-------------|-------------------|
-| [藝術家介紹 About the Artist](./About-the-Artist) | 關於藝術家理念與背景介紹 / Full artist profile and philosophy |
-| [作品總覽 Portfolio Overview](./Portfolio-Overview) | 系列作品與創作符碼 / Series-based artworks and thematic symbols |
-| [網站技術 Website Stack](./Website-Technology-Stack) | 使用之網頁技術與架構 / Technologies and tools behind the site |
-| [聯絡資訊 Contact Info](./Contact-Info) | 社群連結與聯絡方式 / Social links and contact information |
+| [藝術家介紹 About the Artist](https://chiuchunting.github.io/about) | 關於藝術家 / Artist profile |
+| [作品總覽 Portfolio Overview](https://chiuchunting.github.io/works) | 系列作品與創作符碼 / Series-based artworks and thematic symbols |
+| [近期展覽 Exhibitions](https://chiuchunting.github.io/exhibitions) | 最新展覽資訊與活動紀錄 / Recent exhibitions and event highlights |
 
 ---
 
 ## 📬 追蹤藝術家 Follow the Artist
 
 - 🎨 [Instagram](https://www.instagram.com/chiu_j_t/)
-- 📸 [Facebook](https://www.facebook.com/profile.php?id=1143919654)
 
 ---
 
